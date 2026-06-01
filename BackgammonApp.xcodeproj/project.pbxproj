@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		476BA06C2FB2E7E40070594F /* BackgammonEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 476BA06B2FB2E7E40070594F /* BackgammonEngine */; };
+		476BA0792FB2EC210070594F /* BackgammonEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 476BA0782FB2EC210070594F /* BackgammonEngine */; };
+		476BA07C2FB2ED6E0070594F /* BackgammonEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 476BA07B2FB2ED6E0070594F /* BackgammonEngine */; };
+		476BA07F2FB2EE1D0070594F /* BackgammonEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 476BA07E2FB2EE1D0070594F /* BackgammonEngine */; };
+		47908F672FB2F5BD002BED99 /* BackgammonEngine in Frameworks */ = {isa = PBXBuildFile; productRef = 47908F662FB2F5BD002BED99 /* BackgammonEngine */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		476BA04E2FB2E7440070594F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +60,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				476BA07C2FB2ED6E0070594F /* BackgammonEngine in Frameworks */,
+				47908F672FB2F5BD002BED99 /* BackgammonEngine in Frameworks */,
+				476BA0792FB2EC210070594F /* BackgammonEngine in Frameworks */,
+				476BA07F2FB2EE1D0070594F /* BackgammonEngine in Frameworks */,
+				476BA06C2FB2E7E40070594F /* BackgammonEngine in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +125,11 @@
 			);
 			name = BackgammonApp;
 			packageProductDependencies = (
+				476BA06B2FB2E7E40070594F /* BackgammonEngine */,
+				476BA0782FB2EC210070594F /* BackgammonEngine */,
+				476BA07B2FB2ED6E0070594F /* BackgammonEngine */,
+				476BA07E2FB2EE1D0070594F /* BackgammonEngine */,
+				47908F662FB2F5BD002BED99 /* BackgammonEngine */,
 			);
 			productName = BackgammonApp;
 			productReference = 476BA0402FB2E7420070594F /* BackgammonApp.app */;
@@ -195,6 +213,9 @@
 			);
 			mainGroup = 476BA0372FB2E7420070594F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				47908F652FB2F5BD002BED99 /* XCLocalSwiftPackageReference "../Backgammon" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 476BA0412FB2E7420070594F /* Products */;
 			projectDirPath = "";
@@ -570,6 +591,36 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		47908F652FB2F5BD002BED99 /* XCLocalSwiftPackageReference "../Backgammon" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../Backgammon;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		476BA06B2FB2E7E40070594F /* BackgammonEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BackgammonEngine;
+		};
+		476BA0782FB2EC210070594F /* BackgammonEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BackgammonEngine;
+		};
+		476BA07B2FB2ED6E0070594F /* BackgammonEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BackgammonEngine;
+		};
+		476BA07E2FB2EE1D0070594F /* BackgammonEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BackgammonEngine;
+		};
+		47908F662FB2F5BD002BED99 /* BackgammonEngine */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BackgammonEngine;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 476BA0382FB2E7420070594F /* Project object */;
 }
